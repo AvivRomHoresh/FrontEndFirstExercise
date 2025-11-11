@@ -1,0 +1,48 @@
+/* רקע כללי עם גרדיאנט */
+body {
+    background: linear-gradient(135deg, #e0f7fa, #fff);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* כותרת ראשית */
+h1 {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* תמונת פרופיל */
+img.rounded-circle {
+    border: 4px solid #0d6efd;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img.rounded-circle:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* עיצוב לאקורדיון */
+.accordion-button {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #0d6efd;
+    color: white;
+    box-shadow: none;
+}
+
+/* טקסט בתוך גוף האקורדיון */
+.accordion-body {
+    background-color: #f8f9fa;
+    border-left: 4px solid #0d6efd;
+    border-radius: 4px;
+}
+
+/* פוטר */
+footer {
+    margin-top: 60px;
+    font-size: 0.9rem;
+    color: #6c757d;
+}
